@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-04T16:42:13.354Z",
+  "updated": "2026-12-04T23:33:39.830Z",
   "games": {
     "125977609033603": {
       "name": "🐧 Evolve & Survive!",
-      "visits": 7359387,
+      "visits": 7359596,
       "playing": 6,
-      "favorites": 213719,
+      "favorites": 213720,
       "icon": "https://tr.rbxcdn.com/180DAY-9c743eef8774b039bd32d0878fd014b2/512/512/Image/Png/noFilter"
     },
     "118829143845477": {
       "name": "Break To Steal Spooky Eggs",
-      "visits": 136941,
-      "playing": 0,
-      "favorites": 13134,
+      "visits": 137007,
+      "playing": 2,
+      "favorites": 13141,
       "icon": "https://tr.rbxcdn.com/180DAY-6ee867c65db262b6daaedb30093705ab/512/512/Image/Png/noFilter"
     },
     "84622560457958": {
       "name": "Throw Food For Spooky Animals",
-      "visits": 5747203,
-      "playing": 1110,
-      "favorites": 337117,
+      "visits": 5772420,
+      "playing": 943,
+      "favorites": 337842,
       "icon": "https://tr.rbxcdn.com/180DAY-479cf0bbe585c39612c4b1a5e8b0a3fe/512/512/Image/Png/noFilter"
     }
   }
